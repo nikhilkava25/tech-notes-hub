@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Tech Notes Hub - A modern technical blog platform for publishing coding articles and research notes">
+  <meta name="author" content="Your Name">
+  <title>Tech Notes Hub | Modern Dev Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <div class="top-bar">
+    <div class="blog-title">
+      <h1>📘 Tech Notes Hub</h1>
+      <p>developer journal · research notes · code snippets</p>
+    </div>
+    <button class="theme-toggle" id="themeToggle">🌙 Dark mode</button>
+  </div>
+
+  <div class="search-section">
+    <div class="search-wrapper">
+      <input type="text" id="searchInput" placeholder="🔍 Search by title or tags...">
+    </div>
+    <div class="tag-filter" id="tagFilterContainer">
+      <span>🏷️ Filter tags:</span>
+      <button class="tag-badge-filter active" data-tag="all">all</button>
+    </div>
+    <button class="new-post-btn" id="newPostBtn">+ New post</button>
+  </div>
+
+  <div id="mainContent">
+    <div id="postsListContainer" class="posts-grid"></div>
+    <div id="detailContainer"></div>
+  </div>
+</div>
+
+<!-- Modal Form -->
+<div id="postModal" class="modal">
+  <div class="modal-content">
+    <h2>✍️ Create technical note</h2>
+    <form id="blogForm">
+      <div class="form-group">
+        <label>Title *</label>
+        <input type="text" id="postTitle" placeholder="e.g., Understanding React Server Components" required>
+      </div>
+      <div class="form-group">
+        <label>Content (Markdown-like: **bold**, `code`, ``` blocks)</label>
+        <textarea id="postContent" rows="6" placeholder="Write your article here... Use **bold** or `inline code` or ```code block``` "></textarea>
+      </div>
+      <div class="form-group">
+        <label>Tags (comma-separated)</label>
+        <input type="text" id="postTags" placeholder="javascript, react, research, webdev">
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="closeModalBtn">Cancel</button>
+        <button type="submit" class="btn-primary">Publish post</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
